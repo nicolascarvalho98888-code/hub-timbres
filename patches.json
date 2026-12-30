@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "titulo": "Clean Cristalino & Snap",
+    "estilo": "Forró / Arrocha",
+    "pedaleira": "Zoom G1 Four",
+    "guitarra": "Stratocaster (Braço/Meio)",
+    "cadeia": ["Comp", "EQ", "Plate Reverb"],
+    "notas": "Foco em ataque definido para bases rítmicas sem embolar."
+  },
+  {
+    "id": 2,
+    "titulo": "Lead 3º Estágio (Solo)",
+    "estilo": "Worship / Rock",
+    "pedaleira": "Zoom G1 Four",
+    "guitarra": "Stratocaster (Ponte)",
+    "cadeia": ["Overdrive", "MS 1959", "Analog Delay", "Hall Reverb"],
+    "notas": "Cadeia enxuta para evitar Process Overflow e destacar o solo."
+  },
+  {
+    "id": 3,
+    "titulo": "Chorus Super",
+    "estilo": "Jazz / worship / pop",
+    "pedaleira": "Zoom G1 Four ou AmpliTube 5",
+    "guitarra": "Qualquer uma ",
+    "cadeia": ["Chorus", "Compressor"],
+    "notas": "nunca deixe o mix do chorus no maximo."
+  }
+]
