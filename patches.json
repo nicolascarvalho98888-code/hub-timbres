@@ -1,49 +1,49 @@
-﻿[
+[
   {
-    "id": "1798738319",
-    "nome": "Etherial Grace Lead",
+    "id": "1798739168",
+    "nome": "Arrocha Doce Solo",
     "pedaleira": "Cuvave Cube Baby",
-    "estilo": "Worship",
-    "funcao": "Solo swell / lead atmosférico com bastante ambiência",
+    "estilo": "Forró / Arrocha",
+    "funcao": "Solo melódico encorpado com drive médio e delay",
     "data_criacao": "2026-12-31",
-    "explicacao_cadeia": "A cadeia foi desenhada estritamente na ordem física da Cuvave Cube Baby para garantir o comportamento ideal em ambientes de Worship. Começamos com um ganho moderado no Overdrive para empurrar o sinal sem perda de clareza, seguido por um Chorus sutil para dar largura estéreo e movimento. O Delay entra na sequência para criar repetições rítmicas e espaciais que não mascaram a nota principal, alimentando o Reverb denso que borra as caudas gerando o efeito 'swell' celestial. Por fim, o IR seleciona uma simulação de gabinete rica em médios-agudos para cortar a mixagem da igreja sem ferir os ouvidos.",
+    "explicacao_cadeia": "A cadeia respeita rigorosamente a arquitetura fixa do hardware. Começamos com um Overdrive de ganho moderado para aquecer a nota sem perder a clareza do vibrato típico do arrocha. Em seguida, um toque sutil de modulação (Chorus) adiciona largura e doçura ao timbre. O Delay vem logo depois para criar repetições rítmicas encorpadas que preenchem o espaço entre as frases melódicas. O Reverb acrescenta profundidade tridimensional, simulando um palco intimista. Por fim, o IR selecionado molda a resposta de frequência final, cortando excessos de agudos e dando o corpo aveludado ideal para solos de guitarra no forró moderno.",
     "blocos": [
       {
         "efeito": "Overdrive/Distortion",
-        "papel": "Fornece um sustain suave e compressão natural, ideal para notas longas de solo sem excesso de distorção.",
+        "papel": "Fornece sustain e médios presentes para destacar o solo na mixagem sem saturar excessivamente.",
         "parametros": {
-          "Gain": 45,
+          "Gain": 55,
           "Tone": 60
         }
       },
       {
         "efeito": "Modulação",
-        "papel": "Adiciona um Chorus leve para dar profundidade e tridimensionalidade ao timbre principal.",
+        "papel": "Adiciona um chorus suave para dar movimento e um caráter mais vocal e romântico às notas longas.",
         "parametros": {
-          "Rate": 25,
+          "Rate": 30,
           "Depth": 40
         }
       },
       {
         "efeito": "Delay",
-        "papel": "Cria repetições com tempo médio e boa realimentação para preencher os espaços entre as frases musicais do solo.",
+        "papel": "Cria repetições com espaçamento ideal para rítmicas cadenciadas do arrocha, gerando sensação de amplitude.",
         "parametros": {
           "Time": 65,
-          "Feedback": 55,
-          "Mix": 50
+          "Feedback": 45,
+          "Mix": 40
         }
       },
       {
         "efeito": "Reverb",
-        "papel": "Gera uma ambiência longa e expansiva, essencial para o efeito de swell e texturas meditativas.",
+        "papel": "Simula um ambiente de casa de show, dando espacialidade e unindo as repetições do delay ao som direto.",
         "parametros": {
-          "Decay": 85,
-          "Mix": 75
+          "Decay": 50,
+          "Mix": 35
         }
       },
       {
-        "efeito": "IR",
-        "papel": "Simula um gabinete 2x12 aberto, suavizando as altas frequências e equalizando o timbre para linha de som.",
+        "efeito": "IR (Impulse Response)",
+        "papel": "Simula um gabinete 2x12 com falantes equilibrados, suavizando os agudos e conferindo o corpo final do timbre.",
         "parametros": {
           "Slot": 3
         }
@@ -51,148 +51,145 @@
     ]
   },
   {
-    "id": "1798738312",
-    "nome": "Arrocha Crystal Base",
+    "id": "1798739166",
+    "nome": "British Plexi Roar",
     "pedaleira": "M-Vave Tank-G",
-    "estilo": "Forró / Arrocha",
-    "funcao": "Base limpa com estalo (Single-coil) e brilho",
+    "estilo": "Rock Clássico",
+    "funcao": "Base crunch com médios presentes",
     "data_criacao": "2026-12-31",
-    "explicacao_cadeia": "A cadeia foi desenhada respeitando a ordem fixa da M-Vave Tank-G para garantir a dinâmica clássica do Forró e do Arrocha. O Noise Gate limpa ruídos de captores single-coil, seguido pelo Compressor que garante o 'estalo' (attack) característico e sustain nas levadas. O amplificador limpo traz a transparência necessária, moldada por um EQ focado em médios-altos. Modulação sutil emula o efeito Leslie/Chorus típico de baile, com Delay e Reverb curtos para dar ambiência sem perder o foco rítmico.",
+    "explicacao_cadeia": "A cadeia foi montada respeitando a ordem física da Tank-G: começamos com o Noise Gate para manter o silêncio entre os acordes, seguido por um leve Compressor para dar sustentação sem esmagar a dinâmica. O Amp simula um britânico valvulado clássico empurrado, complementado pelo EQ interno com médios destacados para cortar na mix. A modulação sutil traz movimento, o Delay adiciona profundidade estéreo e o Reverb simula uma sala natural, fechando com o IR de uma caixa 4x12 com falantes Greenback para autenticidade.",
     "blocos": [
       {
         "efeito": "Noise Gate",
-        "papel": "Remove ruídos e interferências de captores single-coil sem cortar o ataque da palhetada.",
+        "papel": "Eliminar ruídos indesejados de fundo mantendo o sustain natural das notas.",
         "parametros": {
           "Threshold": 25,
-          "Decay": 30
+          "Decay": 40
         }
       },
       {
         "efeito": "Compressor",
-        "papel": "Equaliza os picos e garante o 'estalo' (percussividade) característico das bases de guitarra no arrocha.",
+        "papel": "Equalizar a dinâmica e adicionar sustain suave aos acordes de base.",
         "parametros": {
-          "Sensitivity": 65,
-          "Level": 70,
-          "Attack": 40
+          "Sustain": 30,
+          "Level": 65,
+          "Tone": 50
         }
       },
       {
         "efeito": "Amp",
-        "papel": "Simula um amplificador estilo Fender Twin Reverb para som limpo, cristalino e com headroom elevado.",
+        "papel": "Simular um amplificador valvulado britânico com saturação em níveis de crunch orgânico.",
         "parametros": {
-          "Gain": 35,
-          "Bass": 45,
-          "Middle": 55,
-          "Treble": 75,
-          "Volume": 80
+          "Gain": 55,
+          "Bass": 50,
+          "Middle": 70,
+          "Treble": 60,
+          "Volume": 75
         }
       },
       {
         "efeito": "EQ",
-        "papel": "Ajuste cirúrgico para destacar a guitarra na mix, cortando excessos de graves e abrindo o brilho nos agudos.",
+        "papel": "Realçar os médios e controlar os graves para garantir presença e clareza no riff.",
         "parametros": {
-          "Low": 40,
-          "Mid": 60,
-          "High": 70,
-          "Presence": 65
+          "Low": 45,
+          "Mid": 65,
+          "High": 55
         }
       },
       {
-        "efeito": "Modulation",
-        "papel": "Chorus sutil para dar movimento, profundidade e um toque moderno ao timbre base.",
+        "efeito": "Modulação",
+        "papel": "Adicionar um Chorus sutil para dar espessura e dimensão tridimensional ao timbre base.",
         "parametros": {
-          "Rate": 25,
-          "Depth": 30,
-          "Mix": 20
-        }
-      },
-      {
-        "efeito": "Delay",
-        "papel": "Delay curto (tipo slapback) para dar dimensão à levada rítmica sem embolar o ritmo acelerado.",
-        "parametros": {
-          "Time": 280,
-          "Feedback": 25,
+          "Depth": 20,
+          "Rate": 30,
           "Mix": 25
         }
       },
       {
+        "efeito": "Delay",
+        "papel": "Criar repetições curtas e discretas que simulam reflexões de palco sem embolar o ritmo.",
+        "parametros": {
+          "Time": 350,
+          "Feedback": 25,
+          "Mix": 20
+        }
+      },
+      {
         "efeito": "Reverb",
-        "papel": "Simula uma sala média (Room) para dar naturalidade e corpo ao som limpo da guitarra.",
+        "papel": "Simular o ambiente acústico de uma sala de ensaio de tamanho médio.",
         "parametros": {
           "Decay": 40,
-          "Tone": 60,
-          "Mix": 30
+          "Tone": 50,
+          "Mix": 25
         }
       },
       {
         "efeito": "IR",
-        "papel": "Carrega a resposta de impulso de um gabinete 2x12 com falantes Alnico para suavizar os agudos e trazer calor analógico.",
+        "papel": "Emular uma caixa acústica 4x12 equipada com falantes clássicos para o timbre final de guitarra.",
         "parametros": {
-          "Slot": 2,
+          "Slot": 3,
           "LowCut": 80,
-          "HighCut": 6500,
-          "Level": 75
+          "HighCut": 6000,
+          "Level": 80
         }
       }
     ]
   },
   {
-    "id": "1798738308",
+    "id": "1798739164",
     "nome": "Heavenly Swell",
     "pedaleira": "Zoom G1 Four",
     "estilo": "Worship",
     "funcao": "Solo swell / lead atmosférico com bastante ambiência",
     "data_criacao": "2026-12-31",
-    "explicacao_cadeia": "A cadeia foi desenhada respeitando o limite de DSP da Zoom G1 Four e otimizada para o estilo Worship. Começamos com o Auto Volume (Slow Gear) para criar o efeito de violino/swell automático nas notas, seguido por um Overdrive transparente apenas para dar sustentação (sustain) sem embolar o som. O Amp e Cab simulados (US Blues) trazem um timbre limpo, encorpado e com muita dinâmica. Por fim, o Delay analógico adiciona profundidade rítmica e o Reverb Hall banha a guitarra em uma ambiência celestial, perfeita para momentos de intro e solos contemplativos.",
+    "explicacao_cadeia": "A cadeia foi desenhada respeitando o limite de 5 blocos da Zoom G1 Four para evitar Process Overflow. Começamos com o Auto Swell para eliminar o ataque da palheta e gerar um efeito de violoncelo/pad. Em seguida, usamos o TS Drive com ganho moderado para adicionar sustain e aquecer o timbre. O Amp UK 30 e sua Cab correspondente trazem a base sonora estilo Vox AC30, perfeita para timbres cristalinos de Worship. Por fim, o Delay HD Reverb fecha a cadeia fornecendo repetições cristalinas e uma cauda de reverberação imensa, criando a atmosfera etérea necessária para solos expressivos.",
     "blocos": [
       {
-        "efeito": "Auto Vol",
-        "papel": "Elimina o ataque inicial da palhetada, criando um efeito de swell suave e contínuo semelhante a um pad de teclado.",
+        "efeito": "Auto Swell",
+        "papel": "Elimina o ataque ríspido da palheta, criando transições suaves de volume que simulam um pad orquestral.",
         "parametros": {
-          "Time": 45,
+          "Time": 65,
           "Shape": 50,
           "Level": 80
         }
       },
       {
         "efeito": "TS Drive",
-        "papel": "Adiciona médios focados e leve compressão, garantindo sustentação (sustain) para as notas longas do solo sem perder a clareza.",
+        "papel": "Adiciona médios empurrados, sustain natural e compressão orgânica para facilitar os bends e legato no solo.",
         "parametros": {
-          "Gain": 30,
+          "Gain": 45,
           "Tone": 60,
           "Level": 75
         }
       },
       {
-        "efeito": "US Blues",
-        "papel": "Simula um amplificador valvulado cristalino e dinâmico, servindo como a base sonora principal do timbre.",
+        "efeito": "UK 30",
+        "papel": "Simula o amplificador Vox AC30, fornecendo o timbre britânico brilhante e dinâmico clássico do estilo Worship.",
         "parametros": {
-          "Gain": 40,
-          "TubeRev": 50,
-          "Bass": 55,
-          "Middle": 60,
-          "Treble": 65,
-          "Presence": 50,
-          "Level": 80
+          "Bass": 50,
+          "Middle": 65,
+          "Treble": 60,
+          "Gain": 55,
+          "Volume": 70
         }
       },
       {
-        "efeito": "FD 2x12",
-        "papel": "Simula o gabinete com dois alto-falantes de 12 polegadas, amaciando as altas frequências e dando corpo analógico ao amplificador.",
+        "efeito": "2x12 UK 30",
+        "papel": "Gabinete correspondente ao amp UK 30, suavizando as altas frequências e trazendo realismo à emulação.",
         "parametros": {
-          "MicType": "Dyn57",
-          "MicDist": 30,
-          "Level": 85
+          "Mic Dist": 30,
+          "Mic Pos": 50,
+          "Level": 75
         }
       },
       {
-        "efeito": "HD Hall",
-        "papel": "Reverb de alta definição tipo Hall que cria uma ambiência vastíssima, ideal para preencher o espaço sonoro em ambientes de igreja.",
+        "efeito": "HD Reverb",
+        "papel": "Efeito combinado de delay e reverb de alta definição que preenche o espaço sonoro com uma ambiência vasta e celestial.",
         "parametros": {
-          "Decay": 85,
+          "Decay": 80,
           "Tone": 50,
           "Mix": 65,
-          "Level": 80
+          "Tail": 100
         }
       }
     ]
