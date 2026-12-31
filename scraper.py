@@ -1,7 +1,15 @@
 import json
+import socket
 import time
 import urllib.request
 from bs4 import BeautifulSoup
+
+# Força o Python a usar IPv4 no Windows (evita erro de DNS/IPv6 no roteador)
+old_getaddrinfo = socket.getaddrinfo
+def new_getaddrinfo(*args, **kwargs):
+    responses = old_getaddrinfo(*args, **kwargs)
+    return [r for r in responses if r[0] == socket.AF_INET]
+socket.getaddrinfo = new_getaddrinfo
 
 ARQUIVO_JSON = "patches.json"
 
@@ -28,8 +36,8 @@ def buscar_novos_timbres():
     total_adicionados = 0
 
     for nome_pedaleira, codigo_url in PEDALEIRAS.items():
-        url = "https://guitarpatches.com" + codigo_url
-        print(f"Buscando timbres de {nome_pedaleira}...")
+        url = f"https://guitarpatches.com/patches.php?unit={codigo_url}"
+        print(f"Buscando timbres de {nome_pedaleira} ({url})...")
 
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -50,7 +58,7 @@ def buscar_novos_timbres():
                 if not titulo_limpo or chave in chaves_existentes:
                     continue
 
-                url_completa = "https://guitarpatches.com" + href.lstrip("/")
+                url_completa = f"https://guitarpatches.com/{href.lstrip('/')}"
 
                 novo_patch = {
                     "id": proximo_id,
