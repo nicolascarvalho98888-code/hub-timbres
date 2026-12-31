@@ -6,15 +6,34 @@
   <title>Hub de Timbres</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
   <header>
     <h1>Hub de Timbres</h1>
     <p>Catálogo rápido de patches e cadeias de sinal</p>
     <input type="text" id="campo-busca" placeholder="Buscar por estilo, música ou pedaleira...">
   </header>
+
   <main>
     <section id="lista-patches"></section>
+
   </main>
+
+    <div id="modal-patch" class="modal escondido">
+    <div class="visor-pedaleira">
+      <div class="visor-topo">
+        <span id="modal-titulo">NOME DO PATCH</span>
+        <button id="fechar-modal">X</button>
+      </div>
+      <p id="modal-info" class="visor-subtitulo"></p>
+      <div id="modal-blocos" class="grade-blocos"></div>
+      
+      <p id="modal-notas" class="visor-rodape"></p>
+    </div>
+  </div>
+<div id="modal-blocos" class="grade-blocos"></div>
+
   <script src="script.js"></script>
 </body>
 </html>

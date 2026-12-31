@@ -6,6 +6,32 @@
     "pedaleira": "Zoom G1 Four",
     "guitarra": "Stratocaster (Braço/Meio)",
     "cadeia": ["Comp", "EQ", "Plate Reverb"],
+    "parametros": [
+      {
+        "efeito": "Comp",
+        "knobs": [
+          { "nome": "SENSE", "valor": "6" },
+          { "nome": "TONE", "valor": "5" },
+          { "nome": "LEVEL", "valor": "100" }
+        ]
+      },
+      {
+        "efeito": "EQ",
+        "knobs": [
+          { "nome": "BASS", "valor": "-2" },
+          { "nome": "MID", "valor": "-3" },
+          { "nome": "TREBLE", "valor": "+4" }
+        ]
+      },
+      {
+        "efeito": "Plate Reverb",
+        "knobs": [
+          { "nome": "DECAY", "valor": "25" },
+          { "nome": "TONE", "valor": "6" },
+          { "nome": "MIX", "valor": "22" }
+        ]
+      }
+    ],
     "notas": "Foco em ataque definido para bases rítmicas sem embolar."
   },
   {
@@ -15,15 +41,41 @@
     "pedaleira": "Zoom G1 Four",
     "guitarra": "Stratocaster (Ponte)",
     "cadeia": ["Overdrive", "MS 1959", "Analog Delay", "Hall Reverb"],
+    "parametros": [
+      {
+        "efeito": "Overdrive",
+        "knobs": [
+          { "nome": "GAIN", "valor": "35" },
+          { "nome": "TONE", "valor": "60" },
+          { "nome": "LEVEL", "valor": "85" }
+        ]
+      },
+      {
+        "efeito": "MS 1959",
+        "knobs": [
+          { "nome": "GAIN", "valor": "55" },
+          { "nome": "BASS", "valor": "45" },
+          { "nome": "MID", "valor": "65" },
+          { "nome": "TREBLE", "valor": "60" }
+        ]
+      },
+      {
+        "efeito": "Analog Delay",
+        "knobs": [
+          { "nome": "TIME", "valor": "420ms" },
+          { "nome": "F.B", "valor": "30" },
+          { "nome": "MIX", "valor": "28" }
+        ]
+      },
+      {
+        "efeito": "Hall Reverb",
+        "knobs": [
+          { "nome": "DECAY", "valor": "50" },
+          { "nome": "TONE", "valor": "5" },
+          { "nome": "MIX", "valor": "35" }
+        ]
+      }
+    ],
     "notas": "Cadeia enxuta para evitar Process Overflow e destacar o solo."
-  },
-  {
-    "id": 3,
-    "titulo": "Chorus Super",
-    "estilo": "Jazz / worship / pop",
-    "pedaleira": "Zoom G1 Four ou AmpliTube 5",
-    "guitarra": "Qualquer uma ",
-    "cadeia": ["Chorus", "Compressor"],
-    "notas": "nunca deixe o mix do chorus no maximo."
   }
 ]
