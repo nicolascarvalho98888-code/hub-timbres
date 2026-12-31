@@ -1,19 +1,19 @@
-name: Robô Buscador de Timbres
+name: Gerar Novos Timbres IA
 
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '0 12 * * *'
+    - cron: '0 12 * * *' # Roda todo dia às 09:00 (horário de Brasília)
+  workflow_dispatch: # Permite rodar manualmente com 1 clique na aba Actions
 
 permissions:
   contents: write
 
 jobs:
-  buscar-patches:
+  gerar-patches:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Baixar código do repositório
+      - name: Baixar repositório
         uses: actions/checkout@v4
 
       - name: Configurar Python
@@ -21,15 +21,17 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Instalar biblioteca BeautifulSoup
-        run: pip install beautifulsoup4
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
 
-      - name: Rodar o robô scraper.py
-        run: python scraper.py
+      - name: Executar Gerador de Timbres
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python gerador_timbres.py
 
-      - name: Salvar novos timbres no GitHub (se houver)
+      - name: Salvar novos timbres no site
         run: |
-          git config user.name "Robô Hub Timbres"
-          git config user.email "actions@github.com"
+          git config --local user.email "action@github.com"
+          git config --local user.name "Robô de Timbres"
           git add patches.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "bot: importa novos timbres automaticamente" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "🎸 Novos timbres gerados por IA" && git push)

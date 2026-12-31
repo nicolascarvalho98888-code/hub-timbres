@@ -5,47 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hub de Timbres</title>
   <link rel="stylesheet" href="style.css">
-  
 </head>
-
 <body>
 
   <header>
     <h1>Hub de Timbres</h1>
     <p>Catálogo rápido de patches e cadeias de sinal</p>
     <input type="text" id="campo-busca" placeholder="Buscar por estilo, música ou pedaleira...">
-        <div id="filtros-rapidos" class="barra-filtros">
-      <button class="btn-filtro ativo" data-filtro="todos">Todos</button>
-      <button class="btn-filtro" data-filtro="Zoom G1 Four">Zoom G1 Four</button>
-      <button class="btn-filtro" data-filtro="Zoom G5n">Zoom G5n</button>
-      <button class="btn-filtro" data-filtro="Zoom MS-50G">Zoom MS-50G</button>
-      <button class="btn-filtro" data-filtro="BOSS">BOSS (GT-1 / GT-100)</button>
-      <button class="btn-filtro" data-filtro="POD Go">Line 6 POD Go</button>
-      <button class="btn-filtro" data-filtro="AmpliTube 5">AmpliTube 5</button>
-      <button class="btn-filtro" data-filtro="Forró">Forró / Arrocha</button>
-      <button class="btn-filtro" data-filtro="Worship">Worship / Rock</button>
-    </div>
+    
+    <div class="painel-filtros">
+      <div class="grupo-filtro">
+        <span class="label-filtro">🎛️ Pedaleira:</span>
+        <div id="filtros-pedaleira" class="barra-filtros"></div>
+      </div>
 
+      <div class="grupo-filtro">
+        <span class="label-filtro">🎸 Estilo:</span>
+        <div id="filtros-estilo" class="barra-filtros"></div>
+      </div>
+    </div>
   </header>
 
   <main>
     <section id="lista-patches"></section>
-
   </main>
 
-    <div id="modal-patch" class="modal escondido">
+  <div id="modal-patch" class="modal escondido">
     <div class="visor-pedaleira">
       <div class="visor-topo">
         <span id="modal-titulo">NOME DO PATCH</span>
-        <button id="fechar-modal">X</button>
+        <div class="visor-acoes">
+          <button id="btn-copiar" class="btn-copiar">📋 Copiar Receita</button>
+          <button id="fechar-modal">X</button>
+        </div>
       </div>
       <p id="modal-info" class="visor-subtitulo"></p>
       <div id="modal-blocos" class="grade-blocos"></div>
-      
       <p id="modal-notas" class="visor-rodape"></p>
     </div>
   </div>
-<div id="modal-blocos" class="grade-blocos"></div>
 
   <script src="script.js"></script>
 </body>

@@ -44,6 +44,65 @@ header p {
   border-color: #00e676;
 }
 
+.painel-filtros {
+  max-width: 900px;
+  margin: 1.5rem auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.grupo-filtro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.label-filtro {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #00e676;
+}
+
+.barra-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn-filtro {
+  background-color: #202024;
+  color: #c4c4cc;
+  border: 1px solid #323238;
+  padding: 0.45rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-filtro:hover {
+  border-color: #00e676;
+  color: #ffffff;
+}
+
+.btn-filtro.ativo {
+  background-color: #00e676;
+  color: #0b130e;
+  border-color: #00e676;
+  font-weight: bold;
+}
+
+.aviso-vazio {
+  text-align: center;
+  color: #8d8d99;
+  grid-column: 1 / -1;
+  padding: 2rem;
+}
+
 #lista-patches {
   max-width: 900px;
   margin: 0 auto;
@@ -146,6 +205,29 @@ header p {
   letter-spacing: 1px;
 }
 
+.visor-acoes {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.btn-copiar {
+  background-color: transparent;
+  color: #00e676;
+  border: 1px solid #00e676;
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-copiar:hover {
+  background-color: #00e676;
+  color: #0b130e;
+}
+
 #fechar-modal {
   background-color: #00e676;
   color: #0b130e;
@@ -239,4 +321,53 @@ header p {
   border-radius: 6px;
   color: #c4f0d4;
   font-size: 0.85rem;
+}
+/* Caixa e botão para presets importados da internet */
+.bloco-externo {
+  grid-column: 1 / -1;
+  background-color: #101f16;
+  border: 1px dashed #00e676;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.bloco-externo p {
+  color: #c4f0d4;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.btn-download-externo {
+  display: inline-block;
+  background-color: #00e676;
+  color: #0b130e;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.7rem 1.2rem;
+  border-radius: 6px;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-download-externo:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+/* Garante que o visor caiba na tela e role por dentro sem cortar o topo */
+.visor-pedaleira {
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Ajusta nomes longos de efeitos no topo dos blocos */
+.bloco-cabecalho {
+  font-size: 0.82rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 6px 8px;
 }
